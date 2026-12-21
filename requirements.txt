@@ -1,0 +1,31 @@
+# --- UI ---
+streamlit>=1.35.0
+
+# --- Audio input (YouTube URLs / uploaded files) ---
+yt-dlp>=2024.8.6
+pydub>=0.25.1
+# NOTE: ffmpeg must also be installed on the system (not a pip package)
+
+# --- Local transcription + Hindi -> English translation ---
+# Whisper can translate with task="translate", so no separate translator is needed
+openai-whisper>=20231117
+torch>=2.2.0
+
+# --- LangChain (LCEL) + Mistral API ---
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-mistralai>=0.1.8
+
+# --- RAG: ChromaDB + HuggingFace embeddings ---
+chromadb>=0.5.0
+langchain-chroma>=0.1.2
+langchain-huggingface>=0.0.3
+sentence-transformers>=3.0.0
+
+# --- Export (PDF / TXT) ---
+fpdf2>=2.7.9
+
+# --- Config ---
+python-dotenv>=1.0.1
